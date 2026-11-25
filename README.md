@@ -1,8 +1,8 @@
 # Mycorrhizal identity shapes conspecific density dependence in temperate forests
 
 This repository contains the analysis code for the manuscript "Mycorrhizal
-identity shapes conspecific density dependence in temperate forests"
-(Carina Berlingeri). It computes a Neighbor Competition Index (NCI) around
+identity shapes conspecific density dependence in temperate forests".
+It computes a Neighbor Crowding Index (NCI) around
 each tree at 8 temperate forest sites, splits that index by neighbor
 mycorrhizal identity (arbuscular mycorrhizal, AM, vs. ectomycorrhizal, EcM),
 and tests how neighborhood composition affects tree growth, survival, and
@@ -24,7 +24,7 @@ Research Center), SCBI (Smithsonian Conservation Biology Institute), WIND
 
 ## Getting the data
 
-Most of the forest census plots used here are part of the ForestGEO network.
+All of the forest census plots used here are part of the ForestGEO network.
 Data requests go through ForestGEO directly:
 **https://ctfs.si.edu/datarequest/**
 
