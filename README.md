@@ -78,7 +78,7 @@ Delete a specific `.rds` file (or the whole output folder) to force a refit.
 ## Key variables
 
 - `myco`: mycorrhizal type -- `"AM"` (arbuscular) or `"EcM"` (ectomycorrhizal)
-- `NCI.10`, `NCI.15`, etc.: total Neighbor Competition Index at radius *r*
+- `NCI.10`, `NCI.15`, etc.: total Neighbor Crowding Index at radius *r*
 - `mycpercnci.10`: % of NCI within 10m from con-mycorrhizal neighbors
 - `conspNCI`, `conmycNCI`, `cmhsNCI`: conspecific, con-mycorrhizal, and
   con-mycorrhizal-heterospecific NCI components
