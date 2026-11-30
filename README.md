@@ -34,10 +34,8 @@ comment for exactly what it expects and where that kind of data typically
 comes from.
 
 ## Running the pipeline
-
-There is no build system -- each script is run with R, in order, with the
-working directory set to the root of this repository (wherever you've
-cloned or downloaded it):
+Each script is run with R, in order, with the
+working directory set to the root of this repository (wherever you've downloaded it):
 
 ```r
 setwd("/path/to/this/repository")
